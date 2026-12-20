@@ -117,6 +117,7 @@ by [kidult00, ](https://www.zhihu.com/people/kidult) update:2022-12-21
 
 - [👩🏻‍🎨 Augmented Reality - Human Interface Guidelines - Design](https://developer.apple.com/design/human-interface-guidelines/technologies/augmented-reality/)
 - [Augmented Reality - Topics - WWDC22 - Apple Developer](https://developer.apple.com/wwdc22/topics/augmented-reality/)
+- [visionOS.fan](https://visionos.fan/) - Weekly Apple Vision Pro & visionOS newsletter covering updates, apps, open-source tools, and community submissions.
 
 <br>
 
